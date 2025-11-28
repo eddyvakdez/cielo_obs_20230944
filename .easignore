@@ -1,0 +1,17 @@
+# Excluir carpetas del sistema de Windows
+AppData/
+ElevatedDiagnostics/
+NTUSER*
+ntuser*
+*.lnk
+Thumbs.db
+Desktop.ini
+
+# Excluir carpetas de desarrollo
+node_modules/
+.expo/
+dist/
+build/
+*.log
+.env
+.git/

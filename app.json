@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "Cielo Obs 20230944",
+    "slug": "cielo-obs-20230944",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Esta app necesita acceso a la ubicación para registrar las coordenadas GPS de las observaciones del cielo.",
+        "NSMicrophoneUsageDescription": "Esta app necesita acceso al micrófono para grabar notas de voz en las observaciones.",
+        "NSCameraUsageDescription": "Esta app necesita acceso a la cámara para tomar fotos de las observaciones del cielo.",
+        "NSPhotoLibraryUsageDescription": "Permitir a Cielo Obs acceder a tus fotos.",
+        "NSPhotoLibraryAddUsageDescription": "Permitir a Cielo Obs guardar fotos."
+      }
+    },
+    "android": {
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.ACCESS_MEDIA_LOCATION",
+        "android.permission.FOREGROUND_SERVICE"
+      ],
+      "package": "com.tunombre.cieloobs"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Permitir a Cielo Obs usar la ubicación para registrar observaciones del cielo."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "La app necesita acceso a la cámara para tomar fotos de observaciones.",
+          "microphonePermission": "La app necesita acceso al micrófono para grabar notas de voz.",
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Permitir a Cielo Obs acceder a tus fotos.",
+          "savePhotosPermission": "Permitir a Cielo Obs guardar fotos.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "fc72dd70-ad8e-4fd6-979b-35ccf262b4a3"
+      }
+    },
+    "owner": "emartinez12"
+  }
+}
