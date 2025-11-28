@@ -1,17 +1,23 @@
-# Excluir carpetas del sistema de Windows
-AppData/
-ElevatedDiagnostics/
-NTUSER*
-ntuser*
-*.lnk
-Thumbs.db
-Desktop.ini
+# Excluir TODO fuera del proyecto
+/*
+!package.json
+!app.json
+!*.js
+!*.jsx
+!assets/
+!screens/
+!database/
+!styles/
+!utils/
+!App.js
+!babel.config.js
+!metro.config.js
+!eas.json
 
-# Excluir carpetas de desarrollo
+# Excluir node_modules y archivos de desarrollo
 node_modules/
 .expo/
-dist/
-build/
+.git/
 *.log
 .env
-.git/
+.DS_Store
